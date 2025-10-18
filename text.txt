@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>De Santos Detailing | Professional Auto Detailing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <h1 class="logo">De Santos Detailing</h1>
+      <ul class="nav-links">
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#book" class="btn">Book Appointment</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content">
+      <h2>Transform Your Car Into a Showroom Masterpiece</h2>
+      <p>Professional car detailing that delivers lasting results. From deep interior cleaning to advanced ceramic coating — we treat every vehicle like it's our own.</p>
+      <a href="#quote" class="btn">Get My Free Quote</a>
+      <a href="#gallery" class="btn-secondary">See Our Work</a>
+    </div>
+  </header>
+
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>At <strong>De Santos Detailing</strong>, we take pride in delivering quality, long-lasting results that keep your vehicle looking its best. Our team uses premium products, expert techniques, and careful attention to detail to restore and protect your vehicle’s appearance. Whether it’s a full interior deep clean, exterior polish, or ceramic coating, we go beyond the surface to ensure every inch shines.</p>
+  </section>
+
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+
+    <div class="service-card">
+      <h3>Interior Deep Clean</h3>
+      <p>Thorough cleaning of seats, carpets, dashboard, and all interior surfaces. Removes stains, odors, and restores that new car feel.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>Exterior Polish</h3>
+      <p>Professional paint correction, polishing, and waxing that restores your car's original shine and provides lasting protection.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>Ceramic Coating</h3>
+      <p>Advanced nano-ceramic protection that bonds to your paint for years of superior gloss, hydrophobic properties, and UV protection.</p>
+    </div>
+  </section>
+
+  <section id="quote" class="quote">
+    <h2>Get Your Free Quote</h2>
+    <form>
+      <label for="vehicle">Select Vehicle Type:</label>
+      <select id="vehicle" name="vehicle">
+        <option>Sedan</option>
+        <option>SUV</option>
+        <option>Truck</option>
+        <option>Luxury Vehicle</option>
+        <option>Other</option>
+      </select>
+
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Your Name" required />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Your Email" required />
+
+      <label for="message">Message:</label>
+      <textarea id="message" rows="4" placeholder="Tell us about your vehicle..."></textarea>
+
+      <button type="submit" class="btn">Get My Free Quote</button>
+    </form>
+  </section>
+
+  <footer>
+    <div class="footer-info">
+      <p><strong>Phone:</strong> (616) 600-3592 | (616) 406-9758</p>
+      <p><strong>Email:</strong> info@desantosdetailing.com</p>
+      <p><strong>Hours:</strong> Mon–Fri: 8AM–6PM | Sat: 9AM–4PM | Sun: Closed</p>
+      <p>Mobile Detailing — We Come To You!</p>
+    </div>
+
+    <p class="copyright">
+      © 2025 De Santos Detailing. All rights reserved.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
